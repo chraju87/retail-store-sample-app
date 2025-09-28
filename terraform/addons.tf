@@ -15,11 +15,11 @@ module "eks_addons" {
   # =============================================================================
   # CERT-MANAGER - SSL Certificate Management
   # =============================================================================
-  enable_cert_manager = true
-  cert_manager = {
-    most_recent = true
-    namespace   = "cert-manager"
-  }
+  # enable_cert_manager = true
+  # cert_manager = {
+  #   most_recent = true
+  #   namespace   = "cert-manager"
+  # }
 
   # =============================================================================
   # NGINX INGRESS CONTROLLER - Load Balancing and Routing
